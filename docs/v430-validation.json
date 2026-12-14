@@ -1,0 +1,1557 @@
+{
+  "version": "4.3.0",
+  "releaseDate": "2026-12-14",
+  "MATLAB": "R2024a Update 9",
+  "EEGLAB": "2023.1",
+  "platform": "Windows 11 x64",
+  "original": {
+    "version": "4.2.1",
+    "archiveSha256": "bfa36169f11a467b0ea9c46a425c1171df7b6eea43a5863d24f75a7c7a7c8067"
+  },
+  "suites": {
+    "quick": {
+      "passed": true,
+      "sectionCount": 29,
+      "sections": [
+        "icaReview",
+        "icaReviewRouting",
+        "customBands",
+        "fusion",
+        "v34",
+        "v35",
+        "v36",
+        "portable",
+        "unified",
+        "protocol",
+        "singleSetRerun",
+        "io",
+        "batchManagement",
+        "v40S0S1",
+        "annotationImport",
+        "stateControls",
+        "stateGate",
+        "equalDurationPSD",
+        "connectivityS15",
+        "v42Core",
+        "v42Inputs",
+        "v42UI",
+        "v42Charts",
+        "v421Capacity",
+        "v421Maps",
+        "v43PLV",
+        "v43Accuracy",
+        "v43Resources",
+        "v43UI"
+      ],
+      "matlabSourcesByteVerified": 445
+    },
+    "full": {
+      "passed": true,
+      "sectionCount": 33,
+      "sections": [
+        "icaReview",
+        "icaReviewRouting",
+        "customBands",
+        "fusion",
+        "v34",
+        "v35",
+        "v36",
+        "portable",
+        "unified",
+        "protocol",
+        "singleSetRerun",
+        "io",
+        "batchManagement",
+        "v40S0S1",
+        "annotationImport",
+        "stateControls",
+        "stateGate",
+        "equalDurationPSD",
+        "connectivityS15",
+        "v42Core",
+        "v42Inputs",
+        "v42UI",
+        "v42Charts",
+        "v421Capacity",
+        "v421Maps",
+        "v43PLV",
+        "v43Accuracy",
+        "v43Resources",
+        "v43UI",
+        "workflow19",
+        "metrics19",
+        "legacyWorkflow",
+        "legacyMetrics"
+      ],
+      "matlabSourcesByteVerified": 445
+    }
+  },
+  "roundoffBySuite": {
+    "quick": 5.551115123125783e-16,
+    "full": 6.661338147750939e-16
+  },
+  "plvOracle": {
+    "passed": true,
+    "comparisons": 23,
+    "uniquePairs": 86201,
+    "maxAbsError": 6.661338147750939e-16,
+    "channels": [
+      2,
+      3,
+      8,
+      19,
+      64,
+      128,
+      256
+    ],
+    "unknownKept": true,
+    "sameSampleAndNaNMasks": true,
+    "cancellationAcrossBlocks": true
+  },
+  "spectralOracle": {
+    "passed": true,
+    "wpliBinsCompared": 800,
+    "wpliMaxAbs": 0,
+    "perWindowFFTIdentical": true,
+    "dropoutsBlockedReference": true,
+    "detrendingModes": 3,
+    "psdMaxAbs": 1.3877787807814457e-17,
+    "crossedBlockBoundary": true,
+    "cpuPowerBlocks": 27,
+    "cpuPowerBins": 396955,
+    "cpuDirect": 15,
+    "cpuLibrary": 12,
+    "cpuMatchesPeriodogram": true,
+    "maxPowerEnergyError": 1.4748802131933724e-15
+  },
+  "referenceArrays": {
+    "testedChannels": [
+      5,
+      19,
+      64,
+      128,
+      256
+    ],
+    "synthetic": true,
+    "checkedArrays": 592,
+    "comparedElements": 19137098.0,
+    "maxAbs": 0,
+    "maxPSDrelative": 0,
+    "maxWPLIabs": 0,
+    "maxWelchCSVabs": 0
+  },
+  "manualHybridEarlyCheck": {
+    "modules": [
+      "psd",
+      "fc",
+      "wpli",
+      "welch",
+      "network"
+    ],
+    "stages": "preliminary device routing on real input before final CPU tuning",
+    "requested": "hybrid",
+    "actual": "cpu",
+    "blockedBothCases": true
+  },
+  "realChecks": {
+    "comparedCSV": 641,
+    "byteEqual": 531,
+    "pathOnly": 87,
+    "numericalTables": 23,
+    "changedNumericalCells": 2889,
+    "maxAbsPLVPerEdge": 2.9976021664879227e-15,
+    "maxAbsIncludingSummaries": 9.947598300641403e-14,
+    "study": "Reviewed SET copies. No new human decision, no new raw-data preprocessing for the two real recordings.",
+    "publicSource": "https://doi.org/10.18112/openneuro.ds003775.v1.2.1",
+    "protocol": "Inherited 4.2.1 parameters; public high-density test uses separately selected quality limits. This is not a population validation.",
+    "realRows": {
+      "SRM003_64_EC": {
+        "automaticMode": "cpu",
+        "effectiveWorkers": 1,
+        "machineLimitAtLaunch": 3,
+        "freeGiB": 8.736701965332031,
+        "inputGiB": 0.03678134549409151,
+        "totalInputGiB": 0.03678134549409151,
+        "avoidPoolStartup": true,
+        "plotsEnabled": true,
+        "calculationTimeSeconds": 161.9596795,
+        "estimatorTables": 243,
+        "modules": {
+          "aec": {
+            "tables": 37,
+            "identical": 34,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "bursts": {
+            "tables": 11,
+            "identical": 8,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "dfa": {
+            "tables": 11,
+            "identical": 8,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "fc": {
+            "tables": 26,
+            "identical": 16,
+            "onlyPath": 2,
+            "numericalTables": 8,
+            "numberOfChangedCells": 1690,
+            "maxAbsDelta": 9.947598300641403e-14,
+            "maxPLVDelta": 1.1102230246251565e-15,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "irasa": {
+            "tables": 10,
+            "identical": 7,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "lzc": {
+            "tables": 10,
+            "identical": 7,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "microstate": {
+            "tables": 13,
+            "identical": 11,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "mse": {
+            "tables": 9,
+            "identical": 6,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "network": {
+            "tables": 30,
+            "identical": 27,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 22
+          },
+          "pac": {
+            "tables": 10,
+            "identical": 7,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "permentropy": {
+            "tables": 8,
+            "identical": 6,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "psd": {
+            "tables": 11,
+            "identical": 9,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 28,
+            "powerChecks": {
+              "cpuFFTCrossChecks": 1,
+              "cpuFFTDirectBlocks": 27,
+              "cpuPeriodogramBlocks": 1,
+              "cpuFFTReason": "",
+              "cpuFFTMaxEnergyError": 1.930019681843434e-15
+            }
+          },
+          "specparam": {
+            "tables": 11,
+            "identical": 9,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "welch": {
+            "tables": 15,
+            "identical": 12,
+            "onlyPath": 3,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 133,
+            "powerChecks": {
+              "cpuFFTCrossChecks": 1,
+              "cpuFFTDirectBlocks": 132,
+              "cpuPeriodogramBlocks": 1,
+              "cpuFFTReason": "",
+              "cpuFFTMaxEnergyError": 1.5647846471429477e-15
+            }
+          },
+          "wpli": {
+            "tables": 31,
+            "identical": 29,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 22
+          }
+        },
+        "plots": {
+          "decodedPNG": 44,
+          "nonemptyFIG": 44,
+          "PDFheaders": 0
+        }
+      },
+      "local19_EO_EC": {
+        "automaticMode": "cpu",
+        "effectiveWorkers": 1,
+        "machineLimitAtLaunch": 2,
+        "freeGiB": 6.649017333984375,
+        "inputGiB": 0.013220335356891155,
+        "totalInputGiB": 0.020138639956712723,
+        "avoidPoolStartup": true,
+        "plotsEnabled": true,
+        "calculationTimeSeconds": 169.9004648,
+        "estimatorTables": 398,
+        "modules": {
+          "aec": {
+            "tables": 69,
+            "identical": 65,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "bursts": {
+            "tables": 17,
+            "identical": 13,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "dfa": {
+            "tables": 17,
+            "identical": 13,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "fc": {
+            "tables": 42,
+            "identical": 25,
+            "onlyPath": 2,
+            "numericalTables": 15,
+            "numberOfChangedCells": 1199,
+            "maxAbsDelta": 1.0658141036401503e-14,
+            "maxPLVDelta": 2.9976021664879227e-15,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "irasa": {
+            "tables": 15,
+            "identical": 11,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "lzc": {
+            "tables": 15,
+            "identical": 11,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "microstate": {
+            "tables": 16,
+            "identical": 14,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "mse": {
+            "tables": 13,
+            "identical": 9,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "network": {
+            "tables": 55,
+            "identical": 51,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 26
+          },
+          "pac": {
+            "tables": 15,
+            "identical": 11,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "permentropy": {
+            "tables": 11,
+            "identical": 9,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "psd": {
+            "tables": 19,
+            "identical": 17,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 21,
+            "powerChecks": {
+              "cpuFFTCrossChecks": 4,
+              "cpuFFTDirectBlocks": 17,
+              "cpuPeriodogramBlocks": 4,
+              "cpuFFTReason": "",
+              "cpuFFTMaxEnergyError": 1.4846317774445428e-15
+            }
+          },
+          "specparam": {
+            "tables": 16,
+            "identical": 14,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 0
+          },
+          "welch": {
+            "tables": 24,
+            "identical": 20,
+            "onlyPath": 4,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 73,
+            "powerChecks": {
+              "cpuFFTCrossChecks": 4,
+              "cpuFFTDirectBlocks": 69,
+              "cpuPeriodogramBlocks": 4,
+              "cpuFFTReason": "",
+              "cpuFFTMaxEnergyError": 1.5586513334815009e-15
+            }
+          },
+          "wpli": {
+            "tables": 54,
+            "identical": 52,
+            "onlyPath": 2,
+            "numericalTables": 0,
+            "numberOfChangedCells": 0,
+            "maxAbsDelta": 0,
+            "maxPLVDelta": 0,
+            "actual": "cpu",
+            "blocks": 26
+          }
+        },
+        "plots": {
+          "decodedPNG": 60,
+          "nonemptyFIG": 60,
+          "PDFheaders": 15
+        }
+      }
+    },
+    "comparison": "Both 4.2.1 and 4.3.0 on serial CPU for direct comparison. All reviewed signal file hashes identical. Full comparison includes all 15 modules and figure exports on both cases.",
+    "samePoolExtraCheck": {
+      "description": "4.2.1 vs 4.3.0 with 2 local CPU workers, before the small-input scheduler change. Includes all 15 modules with plots.",
+      "csv": {
+        "tables": 641,
+        "identical": 531,
+        "onlyPath": 87,
+        "numericalTables": 23,
+        "numberOfChangedCells": 3545,
+        "maxAbsDelta": 9.947598300641403e-14,
+        "maxPLVDelta": 2.9976021664879227e-15
+      },
+      "mat": {
+        "files": 26,
+        "entries": 6422253.0,
+        "maxAbs": 2.3314683517128287e-15,
+        "passed": true
+      }
+    },
+    "inputFilesMatchedBySHA256": {
+      "clinical": 10,
+      "public": 8
+    },
+    "differentWorkers": {
+      "description": "Additional comparison, 4.2.1 two workers vs 4.3.0 serial. Thread-dependent last-place errors also appear in other modules. See matched CPU serial comparison above.",
+      "csv": {
+        "tables": 641,
+        "identical": 506,
+        "onlyPath": 87,
+        "numericalTables": 48,
+        "numberOfChangedCells": 5924,
+        "maxAbsDelta": 9.947598300641403e-14,
+        "maxPLVDelta": 2.9976021664879227e-15
+      },
+      "mat": {
+        "files": 26,
+        "entries": 6422253.0,
+        "maxAbs": 2.4424906541753444e-15,
+        "passed": true
+      },
+      "csvMaxAbsByModule": {
+        "psd": 0,
+        "welch": 0,
+        "microstate": 9.992007221626409e-16,
+        "fc": 9.947598300641403e-14,
+        "wpli": 0,
+        "specparam": 0,
+        "permentropy": 0,
+        "lzc": 0,
+        "bursts": 0,
+        "pac": 0,
+        "aec": 9.992007221626409e-16,
+        "network": 0,
+        "mse": 0,
+        "dfa": 0,
+        "irasa": 9.992007221626409e-15
+      }
+    },
+    "matFileNumerics": {
+      "public": {
+        "psd": {
+          "files": 2,
+          "arrays": 1219,
+          "numericAndLogicalElements": 169297,
+          "maxAbs": 0,
+          "changedValues": 0,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 3
+        },
+        "fc": {
+          "files": 3,
+          "arrays": 778,
+          "numericAndLogicalElements": 217461,
+          "maxAbs": 5.551115123125783e-16,
+          "changedValues": 72620,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 1
+        },
+        "wpli": {
+          "files": 4,
+          "arrays": 205,
+          "numericAndLogicalElements": 2086302.0,
+          "maxAbs": 0,
+          "changedValues": 0,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 1
+        },
+        "network": {
+          "files": 1,
+          "arrays": 110,
+          "numericAndLogicalElements": 1783556.0,
+          "maxAbs": 0,
+          "changedValues": 0,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 0
+        }
+      },
+      "clinical": {
+        "psd": {
+          "files": 3,
+          "arrays": 875,
+          "numericAndLogicalElements": 1432764.0,
+          "maxAbs": 0,
+          "changedValues": 0,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 4
+        },
+        "fc": {
+          "files": 5,
+          "arrays": 551,
+          "numericAndLogicalElements": 41830,
+          "maxAbs": 2.4424906541753444e-15,
+          "changedValues": 16454,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 1
+        },
+        "wpli": {
+          "files": 6,
+          "arrays": 374,
+          "numericAndLogicalElements": 373957,
+          "maxAbs": 0,
+          "changedValues": 0,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 1
+        },
+        "network": {
+          "files": 2,
+          "arrays": 220,
+          "numericAndLogicalElements": 317086,
+          "maxAbs": 0,
+          "changedValues": 0,
+          "sameMissingMask": true,
+          "textMetadataUpdates": 0
+        }
+      },
+      "summary": {
+        "files": 26,
+        "entries": 6422253.0,
+        "maxAbs": 2.4424906541753444e-15,
+        "passed": true
+      }
+    }
+  },
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) Ultra 9 285HX",
+    "logical": 24,
+    "totalGiB": 31.433391571044922,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpuMemoryGiB": 11.9404296875,
+    "gpuComputeCapability": "12.0",
+    "reportedDriver": "616.56",
+    "gpuFailureId": "parallel:gpu:device:DeviceTooNew",
+    "native": false
+  },
+  "cachePaths": {
+    "passed": true,
+    "simulatedRecords": 2,
+    "narrowBandSingleBin": true,
+    "inMemoryEqualsReference": true,
+    "tempMatEqualsReference": true,
+    "numberOfDraws": 19
+  },
+  "gpuBoundaries": {
+    "qualifiedNativeGPUActualEndToEnd": false,
+    "everyCandidateRequiresFullCPU": true,
+    "scientificInputsOnGPU": false,
+    "device": "MATLAB current/default only. No device reset or automatic forward-compatibility override.",
+    "automaticSelection": "Approved transfer + reference + verification wall-time median < 0.90 of CPU median. Single-device client queue. Small blocks remain on CPU.",
+    "PSDRelative": 1e-10,
+    "wPLIAbsolute": 1e-12,
+    "requireSameMissingAndSignForWPLI": true,
+    "strictLibraryCalibrationForCPUPower": true,
+    "syntheticDiagnosticsOnly": {
+      "preEnabledForwardCompatibilityRejectedByProduction": true,
+      "deviceArithmeticOnSyntheticInputsInSeparateSession": true,
+      "maxAbs": [
+        3.8163916471489756e-17,
+        3.469446951953614e-17,
+        3.469446951953614e-17,
+        0
+      ],
+      "kernels": [
+        "psd",
+        "welch",
+        "welch4",
+        "wpli"
+      ],
+      "scope": "isolated synthetic benchmark only, not evidence of native support or production speed"
+    }
+  },
+  "parallel": {
+    "bounded": {
+      "passed": true,
+      "parallelExercised": true,
+      "maxBandPowerDifference": 0,
+      "absoluteTolerance": 1e-10,
+      "maxSimultaneous": 2,
+      "preservedExistingLocalPool": true,
+      "overRequestLimitedToExistingPool": 3,
+      "workerFailurePropagatedAndPoolStillUsable": true
+    },
+    "threads": {
+      "passed": true,
+      "parallelExercised": false,
+      "maxBandPowerDifference": 0,
+      "absoluteTolerance": 1e-10,
+      "preservedExistingThreadPool": true
+    },
+    "missingParallelToolbox": {
+      "existingMatConvNetFolder": true,
+      "nativeSelectedDuringSetup": true,
+      "originalPathRestored": true,
+      "parallelToolboxTemporarilyRemovedFromPathOnly": true,
+      "keptCompatForFallback": true,
+      "simulatedUnavailableDispatch": "serial-fallback",
+      "serialMaxPowerDifference": 0
+    },
+    "mixedQueue": {
+      "passed": true,
+      "syntheticQueueOnly": true,
+      "observedClientJobs": [
+        2,
+        4
+      ],
+      "observedCpuJobs": [
+        1,
+        3,
+        5
+      ],
+      "poolOwnedAndReleased": true,
+      "independentProcesses": 2
+    },
+    "twoSyntheticPreprocessing": {
+      "passed": true,
+      "syntheticSources": 2,
+      "pendingReviewCheckpoints": 2,
+      "temporaryPoolClosed": true,
+      "concurrentProcessIds": 2,
+      "autoWorkers": true,
+      "mode": "cpu",
+      "subjectsPerBatch": 2
+    }
+  },
+  "cpuEstimatorTiming": {
+    "channelCount": 64,
+    "epochs": 76,
+    "threads": 1,
+    "medianMS": [
+      [
+        164.3144,
+        162.7575
+      ],
+      [
+        84.3458,
+        96.0995
+      ]
+    ],
+    "speedRatio": [
+      1.9481041142534663,
+      1.6936352426391394
+    ],
+    "samplesMS": [
+      [
+        [
+          154.7825,
+          206.37140000000002
+        ],
+        [
+          85.1142,
+          110.566
+        ]
+      ],
+      [
+        [
+          174.8004,
+          218.55759999999998
+        ],
+        [
+          98.8473,
+          97.04
+        ]
+      ],
+      [
+        [
+          165.2517,
+          164.0856
+        ],
+        [
+          68.79209999999999,
+          110.56530000000001
+        ]
+      ],
+      [
+        [
+          184.68280000000001,
+          168.7518
+        ],
+        [
+          85.8499,
+          108.8429
+        ]
+      ],
+      [
+        [
+          168.2045,
+          152.43509999999998
+        ],
+        [
+          77.8977,
+          79.4309
+        ]
+      ],
+      [
+        [
+          174.3297,
+          161.64860000000002
+        ],
+        [
+          65.4406,
+          82.9353
+        ]
+      ],
+      [
+        [
+          141.6443,
+          146.8386
+        ],
+        [
+          75.83800000000001,
+          125.3763
+        ]
+      ],
+      [
+        [
+          133.49349999999998,
+          149.7135
+        ],
+        [
+          70.4392,
+          77.33529999999999
+        ]
+      ],
+      [
+        [
+          134.7569,
+          128.3296
+        ],
+        [
+          96.6346,
+          84.0447
+        ]
+      ],
+      [
+        [
+          158.2489,
+          178.7278
+        ],
+        [
+          88.51950000000001,
+          95.3225
+        ]
+      ],
+      [
+        [
+          163.37709999999998,
+          163.8664
+        ],
+        [
+          85.4288,
+          94.462
+        ]
+      ],
+      [
+        [
+          167.29,
+          155.0184
+        ],
+        [
+          83.5774,
+          96.87650000000001
+        ]
+      ]
+    ],
+    "methods": [
+      "PSD fixed 2-s input arrays",
+      "Welch and direct spectrum CSV, 2-s 50 percent overlap"
+    ],
+    "reference": "4.2.1 unchanged estimators, renamed",
+    "passed": true
+  },
+  "cpuTimingScope": {
+    "note": "Same numerical source files. Single-module timings taken before the small-input scheduler and UI were adjusted. Timed alternatives run with one or two explicit slots for broad trial, earlier auto choosing two slots for the narrow trial. The production auto rule now chooses serial for BOTH small jobs when creating a pool would be necessary.",
+    "changedAfterTiming": [
+      "hc_execution_page.m",
+      "hc_resource_assess.m",
+      "hc_resource_input_size.m",
+      "hc_resource_policy.m",
+      "hc_resource_rows.m",
+      "hc_run_metrics.m",
+      "hc_test_v43_resources.m",
+      "hc_test_v43_ui.m"
+    ],
+    "numericallyUnchangedMatlabSourceCount": 437
+  },
+  "dispatch": {
+    "fourMetricsPlotsOff": {
+      "methods": [
+        "CPU serial",
+        "CPU with two processes, pool created at start and released at end"
+      ],
+      "order": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "metrics": [
+        "fc",
+        "psd",
+        "wpli",
+        "welch"
+      ],
+      "measuredWorkers": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "seconds": [
+        [
+          43.582564,
+          54.5809371
+        ],
+        [
+          30.0340612,
+          53.747655
+        ],
+        [
+          29.805379,
+          51.2382985
+        ],
+        [
+          29.5639233,
+          51.6218679
+        ],
+        [
+          29.4829763,
+          51.1726164
+        ]
+      ],
+      "medianSeconds": [
+        29.68465115,
+        51.4300832
+      ],
+      "taskSeconds": [
+        [
+          [
+            10.4317814,
+            4.5536421,
+            3.962531,
+            2.7247978
+          ],
+          [
+            18.5488259,
+            12.0109263,
+            7.5221034,
+            5.4576444
+          ]
+        ],
+        [
+          [
+            9.21446,
+            4.3604194,
+            3.7561992,
+            2.3476984
+          ],
+          [
+            18.2266567,
+            12.102053,
+            7.2149578,
+            5.6346593
+          ]
+        ],
+        [
+          [
+            9.1022143,
+            4.1766512,
+            3.7908045,
+            2.3560269
+          ],
+          [
+            17.5221009,
+            11.3533397,
+            6.9568159,
+            5.1514243
+          ]
+        ],
+        [
+          [
+            9.1522724,
+            4.0374998,
+            3.6342145,
+            2.3876705
+          ],
+          [
+            17.9514021,
+            11.5088173,
+            6.9697939,
+            5.5952386
+          ]
+        ],
+        [
+          [
+            9.0174371,
+            4.3401033,
+            3.5787442,
+            2.3913127
+          ],
+          [
+            17.4987879,
+            11.0896332,
+            6.8901532,
+            5.2774173
+          ]
+        ]
+      ],
+      "freeGiB": [
+        [
+          11.437816619873047,
+          11.060733795166016
+        ],
+        [
+          11.02523422241211,
+          10.926612854003906
+        ],
+        [
+          10.930831909179688,
+          10.938301086425781
+        ],
+        [
+          11.159717559814453,
+          10.918888092041016
+        ],
+        [
+          11.005329132080078,
+          10.959697723388672
+        ]
+      ],
+      "scope": "SRM003 reviewed SET. Four independent metrics via hc_run_metrics; includes data, verification, pool start and release, analysis, output and publication. Plots off. One warm-up excluded, four timed pairs.",
+      "tablesCompared": 415,
+      "numericDifferencesByMetric": {
+        "fc": 9.947598300641403e-14
+      },
+      "maxAbs": 9.947598300641403e-14,
+      "dataPathCellsIgnored": 265,
+      "changedNumericCells": 7155,
+      "serialTimeSavingPercentVsNewPool": 42.281541652260046
+    },
+    "allMetricsPlotsOn": {
+      "methods": [
+        "CPU serial",
+        "CPU with two processes, pool created at start and released at end"
+      ],
+      "order": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "metrics": [
+        "psd",
+        "welch",
+        "microstate",
+        "fc",
+        "wpli",
+        "specparam",
+        "permentropy",
+        "lzc",
+        "bursts",
+        "pac",
+        "aec",
+        "network",
+        "mse",
+        "dfa",
+        "irasa"
+      ],
+      "measuredWorkers": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "seconds": [
+        [
+          155.1260962,
+          183.3493677
+        ],
+        [
+          148.4830402,
+          181.7258369
+        ]
+      ],
+      "medianSeconds": [
+        151.8045682,
+        182.5376023
+      ],
+      "taskSeconds": [
+        [
+          [
+            27.8827521,
+            2.6223184,
+            12.3882304,
+            12.9356028,
+            7.1592559,
+            15.0327672,
+            3.2126118,
+            2.7285656,
+            5.0599799,
+            2.233104,
+            3.0504441,
+            5.1027287,
+            5.7928031,
+            2.4210978,
+            26.4110656
+          ],
+          [
+            31.5778888,
+            10.7129825,
+            21.0798817,
+            20.3030904,
+            10.2403616,
+            15.8237309,
+            5.6604126,
+            5.26089,
+            8.166042,
+            5.1276488,
+            5.8737664,
+            8.3454189,
+            19.6028129,
+            4.7835291,
+            60.7589568
+          ]
+        ],
+        [
+          [
+            22.453103,
+            2.277515,
+            11.2336048,
+            12.7227604,
+            6.8815583,
+            14.5964771,
+            3.2913641,
+            2.5084859,
+            5.0349399,
+            2.2054174,
+            2.8291843,
+            5.4053894,
+            6.1511555,
+            2.6238046,
+            26.2743687
+          ],
+          [
+            31.4674788,
+            10.4923742,
+            21.0517239,
+            19.0600433,
+            9.8531491,
+            15.1037263,
+            5.6990449,
+            5.2195531,
+            7.911547,
+            4.9728758,
+            5.4949073,
+            8.3885561,
+            19.4675566,
+            4.8370677,
+            61.8437444
+          ]
+        ]
+      ],
+      "freeGiB": [
+        [
+          10.156753540039062,
+          9.52212905883789
+        ],
+        [
+          9.718132019042969,
+          9.763656616210938
+        ]
+      ],
+      "scope": "SRM003 reviewed SET. All 15 metrics via hc_run_metrics; includes data, verification, pool start and release, analysis, output and publication. Plots on. Two exploratory timed pairs in reversed order.",
+      "tablesCompared": 486,
+      "numericDifferencesByMetric": {
+        "microstate": 2.0122792321330962e-16,
+        "fc": 9.947598300641403e-14,
+        "irasa": 9.992007221626409e-15
+      },
+      "maxAbs": 9.947598300641403e-14,
+      "dataPathCellsIgnored": 218,
+      "changedNumericCells": 4938,
+      "serialTimeSavingPercentVsNewPool": 16.83654968223498
+    },
+    "smallBatchPolicy": {
+      "coldPoolThresholdMiB": 64,
+      "scope": "Scheduling heuristic for metric batches with known total size only. Existing local pools may be used. Manual upper bounds remain available.",
+      "measured": {
+        "small64": {
+          "requested": "auto",
+          "actual": "cpu",
+          "gpu": "tooNew",
+          "automaticWorkers": true,
+          "actualWorkers": 1,
+          "recommended": 1,
+          "inputMiB": 37.66409778594971,
+          "previewAndRunSizeMatch": true,
+          "noPoolLeft": true,
+          "modules": [
+            "fc",
+            "psd",
+            "wpli",
+            "welch"
+          ],
+          "passed": true
+        },
+        "small19": {
+          "requested": "auto",
+          "actual": "cpu",
+          "gpu": "tooNew",
+          "automaticWorkers": true,
+          "actualWorkers": 1,
+          "recommended": 1,
+          "inputMiB": 20.621967315673828,
+          "previewAndRunSizeMatch": true,
+          "noPoolLeft": true,
+          "modules": [
+            "fc",
+            "psd",
+            "wpli",
+            "welch"
+          ],
+          "passed": true
+        },
+        "manual64": {
+          "requested": "hybrid",
+          "actual": "cpu",
+          "gpu": "tooNew",
+          "automaticWorkers": false,
+          "actualWorkers": 2,
+          "recommended": 1,
+          "inputMiB": 37.66409778594971,
+          "previewAndRunSizeMatch": true,
+          "noPoolLeft": true,
+          "modules": [
+            "fc",
+            "psd",
+            "wpli",
+            "welch"
+          ],
+          "passed": true
+        }
+      }
+    }
+  },
+  "cpuModuleTiming": {
+    "versions": [
+      "4.2.1",
+      "4.3.0"
+    ],
+    "metrics": [
+      "fc",
+      "wpli",
+      "psd",
+      "welch"
+    ],
+    "cpuThreads": 1,
+    "orderedTests": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "seconds": [
+      [
+        [
+          57.0067328,
+          23.5265963,
+          25.0276417,
+          20.0974123
+        ],
+        [
+          32.7005303,
+          22.1190995,
+          24.9182848,
+          20.0278409
+        ]
+      ],
+      [
+        [
+          50.8481196,
+          22.5253964,
+          25.2957405,
+          19.8561573
+        ],
+        [
+          31.9669856,
+          21.7403309,
+          24.8314487,
+          19.7503066
+        ]
+      ],
+      [
+        [
+          48.1448369,
+          23.1194408,
+          23.3028368,
+          21.0864402
+        ],
+        [
+          30.907788,
+          21.0416007,
+          23.8244669,
+          19.5681718
+        ]
+      ],
+      [
+        [
+          43.8373417,
+          21.8536672,
+          23.1104121,
+          18.3952629
+        ],
+        [
+          29.0403618,
+          20.5545101,
+          23.2656829,
+          19.1789271
+        ]
+      ],
+      [
+        [
+          50.1586004,
+          21.9673164,
+          23.9385296,
+          19.4409826
+        ],
+        [
+          30.6325828,
+          21.1034967,
+          24.6127027,
+          18.5945967
+        ]
+      ]
+    ],
+    "medianSeconds": [
+      [
+        49.15171865,
+        22.246356400000003,
+        23.620683200000002,
+        19.648569950000002
+      ],
+      [
+        30.770185400000003,
+        21.0725487,
+        24.218584800000002,
+        19.37354945
+      ]
+    ],
+    "speedRatio": [
+      1.597381296571583,
+      1.0557031670307637,
+      0.9753122816656075,
+      1.014195669240156
+    ],
+    "excludeFirstWarmup": true,
+    "data": "SRM003 EC reviewed, 64 channels, 7 configured bands; module file I/O on, plots/publication off, independent CPU session",
+    "paired": {
+      "fc": {
+        "old": 49.15171865,
+        "new": 30.770185400000003,
+        "ratio": 1.597381296571583,
+        "pct": 37.397539200798626,
+        "oldRange": [
+          43.8373417,
+          50.8481196
+        ],
+        "newRange": [
+          29.0403618,
+          31.9669856
+        ]
+      },
+      "wpli": {
+        "old": 22.246356400000003,
+        "new": 21.0725487,
+        "ratio": 1.0557031670307637,
+        "pct": 5.2764042744546,
+        "oldRange": [
+          21.8536672,
+          23.1194408
+        ],
+        "newRange": [
+          20.5545101,
+          21.7403309
+        ]
+      },
+      "psd": {
+        "old": 23.620683200000002,
+        "new": 24.218584800000002,
+        "ratio": 0.9753122816656075,
+        "pct": -2.531262939930544,
+        "oldRange": [
+          23.1104121,
+          25.2957405
+        ],
+        "newRange": [
+          23.2656829,
+          24.8314487
+        ]
+      },
+      "welch": {
+        "old": 19.648569950000002,
+        "new": 19.37354945,
+        "ratio": 1.014195669240156,
+        "pct": 1.3996972843308815,
+        "oldRange": [
+          18.3952629,
+          21.0864402
+        ],
+        "newRange": [
+          18.5945967,
+          19.7503066
+        ]
+      }
+    },
+    "verifiedTables": 375,
+    "maxAbs": 9.947598300641403e-14
+  }
+}
